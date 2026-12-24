@@ -1,0 +1,6 @@
+numpy>=2.0
+torch>=2.6
+streamlit>=1.49
+plotly>=6.0
+matplotlib>=3.8
+miepython>=3.4
